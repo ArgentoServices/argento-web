@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Argento | Nuestras Soluciones</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            --azul-argento: #5d8896;
+            --azul-oscuro: #2c3e50;
+            --verde-acento: #25d366;
+        }
+        /* Desplazamiento suave para los links del menú */
+        html { scroll-behavior: smooth; }
+        
+        body { font-family: 'Roboto', sans-serif; color: var(--azul-oscuro); background-color: #f8f9fa; }
+        h1, h2, h3, h4, h5, .nav-link, .btn { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+
+        /* Navegación */
+        .navbar { background-color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .nav-link.menu-link { color: var(--azul-argento) !important; text-transform: uppercase; font-size: 0.85rem; font-weight: bold; letter-spacing: 1px; }
+        .nav-link.menu-link:hover { color: var(--azul-oscuro) !important; }
+
+        /* Cabecera Interna */
+        .page-header { background: linear-gradient(45deg, var(--azul-oscuro), var(--azul-argento)); color: white; padding: 100px 0 50px; text-align: center; }
+        
+        /* Secciones de Soluciones */
+        .solucion-section { 
+            padding: 80px 0; 
+            background-color: #fff; 
+            border-bottom: 1px solid #eee;
+            /* Esto evita que el menú fijo tape el título al hacer scroll */
+            scroll-margin-top: 80px; 
+        }
+        .solucion-section:nth-child(even) { background-color: #f8f9fa; } /* Alternar colores de fondo */
+        
+        .solucion-img { 
+            background-color: #e9ecef; 
+            border-radius: 15px; 
+            height: 400px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            color: #adb5bd; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        .feature-list li { margin-bottom: 10px; display: flex; align-items: flex-start; }
+        .feature-list i { color: var(--azul-argento); font-size: 1.2rem; margin-right: 15px; }
+
+        /* Tarjetas de Soluciones Extra (ERP / RRHH) */
+        .extra-card { border: none; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); height: 100%; transition: transform 0.3s; }
+        .extra-card:hover { transform: translateY(-5px); }
+
+        /* Footer */
+        footer { background-color: var(--azul-argento); color: white; padding: 60px 0; }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo-argento.png" alt="Argento" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link menu-link" href="index.html">Inicio</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link menu-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Nosotros</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="nosotros.html">Quiénes Somos</a></li>
+                            <li><a class="dropdown-item" href="clientes.html">Nuestros Clientes</a></li>
+                            <li><a class="dropdown-item" href="partners.html">Partners y Alianzas</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link menu-link" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link menu-link" href="tecnologias.html">Tecnologías</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link menu-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Soluciones</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="soluciones.html#cms">CMS Central</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#sai">SAI Inmobiliaria</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#scg">SCG Gestión</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#carto">CARTO</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item"><a class="nav-link menu-link" href="proyectos.html">Proyectos</a></li>
+                    <li class="nav-item ms-2"><a class="btn btn-dark rounded-pill px-4" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container mt-4">
+            <h1 class="display-4 text-uppercase">Plataformas y Soluciones</h1>
+            <p class="lead">Herramientas tecnológicas de alto impacto para la administración pública y privada.</p>
+        </div>
+    </header>
+
+    <section id="cms" class="solucion-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="text-uppercase text-muted small fw-bold mb-2">Desarrollo Web y Comunicación</div>
+                    <h2 class="display-5 mb-4" style="color: var(--azul-oscuro);">CMS Central</h2>
+                    <p class="lead">Ecosistema multiplataforma de administración de imagen y contenido de portales públicos informativos.</p>
+                    <p>Aplicación web privada cuya función es coordinar y administrar el contenido, estilos, código, logos, e imágenes de múltiples sitios. Permite crear una red de aplicaciones web con navegación intuitiva y experiencia de usuario (UX) unificada.</p>
+                    
+                    <ul class="list-unstyled feature-list mt-4">
+                        <li><i class="bi bi-check-circle-fill"></i> <div><strong>Control Central:</strong> Administración centralizada y control de código/estilo.</div></li>
+                        <li><i class="bi bi-check-circle-fill"></i> <div><strong>Portal Principal:</strong> Sitio web público alimentado por la red de portales.</div></li>
+                        <li><i class="bi bi-check-circle-fill"></i> <div><strong>Portales de Dependencia:</strong> Sitios administrados de manera independiente pero gobernados visualmente por el control central.</div></li>
+                        <li><i class="bi bi-check-circle-fill"></i> <div><strong>Personalización:</strong> Gestión avanzada de roles de usuario (Titular, Apoyo, Administrador).</div></li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <div class="solucion-img">
+                        <i class="bi bi-window-sidebar" style="font-size: 5rem;"></i><span class="ms-3 fs-4">Imagen CMS Central</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sai" class="solucion-section">
+        <div class="container">
+            <div class="row align-items-center flex-lg-row-reverse">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="text-uppercase text-muted small fw-bold mb-2">Gestión Tributaria</div>
+                    <h2 class="display-5 mb-4" style="color: var(--azul-oscuro);">SAI Inmobiliaria</h2>
+                    <p class="lead">Sistema multiplataforma de Control Predial y Recaudación.</p>
+                    <p>Aplicación modular para el manejo integral de los servicios prediales: recursos, recaudación, trámites y contribuyentes. Desarrollado en módulos interconectables que tienen como finalidad un óptimo manejo de los servicios e ingresos gubernamentales.</p>
+                    
+                    <ul class="list-unstyled feature-list mt-4">
+                        <li><i class="bi bi-check-circle-fill"></i> <div><strong>Módulos Básicos Internos:</strong> Control de catastro, tipo de suelo y padrón de contribuyentes.</div></li>
+                        <li><i class="bi bi-check-circle-fill"></i> <div><strong>Control y Recaudación:</strong> Gestión transparente de recursos financieros.</div></li>
+                        <li><i class="bi bi-check-circle-fill"></i> <div><strong>Módulos Públicos:</strong> Portal ciudadano para trámites, servicios y consultas de situación predial.</div></li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <div class="solucion-img">
+                        <i class="bi bi-building-gear" style="font-size: 5rem;"></i><span class="ms-3 fs-4">Imagen SAI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="scg" class="solucion-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="text-uppercase text-muted small fw-bold mb-2">Administración y Procesos</div>
+                    <h2 class="display-5 mb-4" style="color: var(--azul-oscuro);">Sistema de Control de Gestión (SCG)</h2>
+                    <p class="lead">Aplicación de Gestión Documental para la optimización del flujo informativo.</p>
+                    <p>Facilita a los usuarios de diferentes departamentos de una empresa o dependencia la transmisión de documentos entre áreas, poder turnarlos a través de su estructura jerárquica, y llevar un seguimiento detallado con reportes de productividad.</p>
+                    
+                    <ul class="list-unstyled feature-list mt-4">
+                        <li><i class="bi bi-check-circle-fill"></i> <div><strong>Cero Papel:</strong> Ahorros significativos mediante uso extensivo de firma electrónica y archivos digitales.</div></li>
+                        <li>

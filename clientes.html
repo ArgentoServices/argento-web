@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Argento | Nuestros Clientes</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            --azul-argento: #5d8896;
+            --azul-oscuro: #2c3e50;
+        }
+        body { font-family: 'Roboto', sans-serif; color: var(--azul-oscuro); background-color: #f8f9fa; }
+        h1, h2, h3, h5, .nav-link, .btn { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+
+        /* Navegación */
+        .navbar { background-color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .nav-link.menu-link { color: var(--azul-argento) !important; text-transform: uppercase; font-size: 0.85rem; font-weight: bold; letter-spacing: 1px; }
+        .nav-link.menu-link:hover { color: var(--azul-oscuro) !important; }
+
+        /* Cabecera Interna */
+        .page-header { background: linear-gradient(45deg, var(--azul-oscuro), var(--azul-argento)); color: white; padding: 100px 0 50px; text-align: center; }
+        
+        /* Títulos de Sección */
+        .section-title { position: relative; display: inline-block; margin-bottom: 40px; color: var(--azul-oscuro); text-transform: uppercase; }
+        .section-title::after { content: ''; width: 50px; height: 3px; background-color: var(--azul-argento); position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); }
+
+        /* Cuadrícula de Logos de Clientes */
+        .client-card {
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            height: 150px; /* Altura fija para que todas las cajas sean iguales */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            border: 1px solid #eaeaea;
+            transition: all 0.3s ease;
+        }
+        .client-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            border-color: var(--azul-argento);
+        }
+        
+        /* Estilo para que los logos se adapten perfectamente a la caja */
+        .client-logo {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain; /* Evita que los logos se deformen */
+            filter: grayscale(100%); /* Efecto elegante en blanco y negro */
+            opacity: 0.7;
+            transition: all 0.4s ease;
+        }
+        
+        /* Al pasar el mouse, el logo recupera su color original */
+        .client-card:hover .client-logo {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+
+        /* Footer */
+        footer { background-color: var(--azul-argento); color: white; padding: 60px 0; margin-top: 80px; }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo-argento.png" alt="Argento" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link menu-link" href="index.html">Inicio</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link menu-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Nosotros</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="nosotros.html">Quiénes Somos</a></li>
+                            <li><a class="dropdown-item active" href="clientes.html">Nuestros Clientes</a></li>
+                            <li><a class="dropdown-item" href="partners.html">Partners y Alianzas</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link menu-link" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link menu-link" href="tecnologias.html">Tecnologías</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link menu-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Soluciones</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="soluciones.html#cms">CMS Central</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#sai">SAI Inmobiliaria</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#scg">SCG Gestión</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#carto">CARTO</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item"><a class="nav-link menu-link" href="proyectos.html">Proyectos</a></li>
+                    <li class="nav-item ms-2"><a class="btn btn-dark rounded-pill px-4" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container mt-4">
+            <h1 class="display-4 text-uppercase">Nuestros Clientes</h1>
+            <p class="lead">Empresas e instituciones que confían en nuestras soluciones tecnológicas.</p>
+        </div>
+    </header>
+
+    <section class="container py-5 mt-4 text-center">
+        <h2 class="section-title">Confían en Nosotros</h2>
+        <p class="mb-5 text-muted">A lo largo de nuestra trayectoria, hemos colaborado con líderes de la industria y el sector público para transformar sus operaciones a través de la tecnología.</p>
+        
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="client-card">
+                    <img src="logo-cliente1.png" alt="Cliente 1" class="client-logo">
+                </div>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="client-card">
+                    <img src="logo-cliente2.png" alt="Cliente 2" class="client-logo">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="client-card">
+                    <img src="logo-cliente3.png" alt="Cliente 3" class="client-logo">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="client-card">
+                    <img src="logo-cliente4.png" alt="Cliente 4" class="client-logo">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="client-card">
+                    <img src="logo-cliente5.png" alt="Cliente 5" class="client-logo">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="client-card">
+                    <img src="logo-cliente6.png" alt="Cliente 6" class="client-logo">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="client-card">
+                    <img src="logo-cliente7.png" alt="Cliente 7" class="client-logo">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="client-card">
+                    <img src="logo-cliente8.png" alt="Cliente 8" class="client-logo">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-light py-5 mt-5 text-center">
+        <div class="container">
+            <h3 class="mb-4" style="color: var(--azul-oscuro);">¿Listo para unirte a ellos?</h3>
+            <p class="lead mb-4 text-muted">Descubre cómo podemos llevar la tecnología de tu empresa al siguiente nivel.</p>
+            <a href="contacto.html" class="btn btn-lg px-5 rounded-pill" style="background-color: var(--azul-argento); color: white;">Contáctanos Hoy</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p class="small mb-0">© 2026 Argento Technology Innovation. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

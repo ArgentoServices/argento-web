@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Argento | Nuestros Servicios</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            --azul-argento: #5d8896;
+            --azul-oscuro: #2c3e50;
+        }
+        body { font-family: 'Roboto', sans-serif; color: var(--azul-oscuro); background-color: #f8f9fa; }
+        h1, h2, h3, h5, .nav-link, .btn { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+
+        .navbar { background-color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .nav-link.menu-link { color: var(--azul-argento) !important; text-transform: uppercase; font-size: 0.85rem; font-weight: bold; letter-spacing: 1px; }
+        .nav-link.menu-link:hover { color: var(--azul-oscuro) !important; }
+
+        .page-header { background: linear-gradient(45deg, var(--azul-oscuro), var(--azul-argento)); color: white; padding: 100px 0 50px; text-align: center; }
+        
+        .nav-tabs { border-bottom: 2px solid #dee2e6; margin-bottom: 30px; justify-content: center; }
+        .nav-tabs .nav-link { color: #6c757d; border: none; border-bottom: 3px solid transparent; font-size: 1rem; padding: 10px 15px; transition: all 0.3s; font-weight: bold; }
+        .nav-tabs .nav-link:hover { color: var(--azul-argento); }
+        .nav-tabs .nav-link.active { color: var(--azul-oscuro); border-bottom: 3px solid var(--azul-argento); background: transparent; }
+
+        .service-card { border: none; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.2s; height: 100%; }
+        .service-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        
+        /* ESTILO PARA TUS IMÁGENES PRINCIPALES DE CADA SERVICIO */
+        .service-custom-img { width: 65px; height: 65px; object-fit: contain; margin-bottom: 15px; }
+        
+        /* Etiquetas de Tecnología (LIMPIAS, SIN IMAGEN) */
+        .badge-tech { 
+            background-color: #e9ecef; color: var(--azul-oscuro); font-weight: 500; font-size: 0.85rem; 
+            padding: 6px 15px; margin: 4px; border-radius: 20px; border: 1px solid #ced4da; 
+            display: inline-block; text-decoration: none; transition: all 0.3s ease;
+        }
+        .badge-tech:hover { background-color: var(--azul-argento); color: white; border-color: var(--azul-argento); transform: translateY(-2px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+
+        footer { background-color: var(--azul-argento); color: white; padding: 60px 0; margin-top: 80px; }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo-argento.png" alt="Argento" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link menu-link" href="index.html">Inicio</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link menu-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Nosotros</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="nosotros.html">Quiénes Somos</a></li>
+                            <li><a class="dropdown-item" href="clientes.html">Nuestros Clientes</a></li>
+                            <li><a class="dropdown-item" href="partners.html">Partners y Alianzas</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link menu-link" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link menu-link" href="tecnologias.html">Tecnologías</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link menu-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Soluciones</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="soluciones.html#cms">CMS Central</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#sai">SAI Inmobiliaria</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#scg">SCG Gestión</a></li>
+                            <li><a class="dropdown-item" href="soluciones.html#carto">CARTO</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item"><a class="nav-link menu-link" href="proyectos.html">Proyectos</a></li>
+                    <li class="nav-item ms-2"><a class="btn btn-dark rounded-pill px-4" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container mt-4">
+            <h1 class="display-4 text-uppercase">Nuestros Servicios</h1>
+            <p class="lead">Soluciones a la medida con las tecnologías más robustas del mercado.</p>
+        </div>
+    </header>
+
+    <section class="container py-5">
+        
+        <ul class="nav nav-tabs flex-wrap" id="serviciosTab" role="tablist">
+            <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#desarrollo" type="button" role="tab">Desarrollo</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#web" type="button" role="tab">Sitios Web y Apps</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#serviciosweb" type="button" role="tab">Servicios Web</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#bd" type="button" role="tab">Bases de Datos</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#servidores" type="button" role="tab">Servidores</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#innovacion" type="button" role="tab">Innovación</button></li>
+        </ul>
+
+        <div class="tab-content mt-4" id="serviciosTabContent">
+            
+            <div class="tab-pane fade show active" id="desarrollo" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card service-card p-4">
+                            <img src="3. Desarrollo/desarrollo de sistemas a la medida.png" class="service-custom-img" alt="Desarrollo a la Medida">
+                            <h4>Desarrollo de Sistemas a la Medida</h4>
+                            <p>Desarrollo de sistemas web y de escritorio, reingeniería de sistemas y mejora de procesos operativos.</p>
+                            <div class="mt-3">
+                                <a href="tecnologias.html" class="badge-tech">Java</a>
+                                <a href="tecnologias.html" class="badge-tech">.NET</a>
+                                <a href="tecnologias.html" class="badge-tech">PHP</a>
+                                <a href="tecnologias.html" class="badge-tech">Python</a>
+                                <a href="tecnologias.html" class="badge-tech">Oracle EBS</a>
+                                <a href="tecnologias.html" class="badge-tech">SAP (Flex y ABAP)</a>
+                                <a href="tecnologias.html" class="badge-tech">Adobe</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card service-card p-4">
+                            <img src="3. Desarrollo/mantenimiento de sistemas legados.png" class="service-custom-img" alt="Sistemas Legados">
+                            <h4>Mantenimiento de Sistemas Legados</h4>
+                            <p>Actualización, soporte y prevención para tecnologías anteriores asegurando la continuidad de tu negocio.</p>
+                            <div class="mt-3">
+                                <a href="tecnologias.html" class="badge-tech">Clipper</a>
+                                <a href="tecnologias.html" class="badge-tech">Dbase</a>
+                                <a href="tecnologias.html" class="badge-tech">FoxPro / Visual FoxPro</a>
+                                <a href="tecnologias.html" class="badge-tech">Cobol</a>
+                                <a href="tecnologias.html" class="badge-tech">Crystal Reports</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="web" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card service-card p-4">
+                            <img src="6. Servicios web/creación de páginas web estáticas y dinámicas.png" class="service-custom-img" alt="Creación Web">
+                            <h4>Creación y Mantenimiento Web</h4>
+                            <p>Desarrollo de páginas estáticas y dinámicas, web testing, planes de alojamiento y CMS personalizados.</p>
+                            <div class="mt-3">
+                                <a href="tecnologias.html" class="badge-tech">HTML5 / JavaScript</a>
+                                <a href="tecnologias.html" class="badge-tech">CMS Personalizados</a>
+                                <a href="tecnologias.html" class="badge-tech">Planes de Alojamiento</a>
+                                <a href="tecnologias.html" class="badge-tech">Mantenimiento Web</a>
+                                <a href="tecnologias.html" class="badge-tech">Web testing</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card service-card p-4">
+                            <img src="2. Web_apps/ios.png" class="service-custom-img" alt="Apps Móviles">
+                            <h4>Aplicaciones Móviles</h4>
+                            <p>Evoluciona tu empresa con una aplicación móvil diseñada a tu medida y adaptada a tu infraestructura.</p>
+                            <div class="mt-3">
+                                <a href="tecnologias.html" class="badge-tech">iOS (Swift)</a>
+                                <a href="tecnologias.html" class="badge-tech">Android (Java)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="serviciosweb" role="tabpanel">
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-8">
+                        <div class="card service-card p-4 text-center">
+                            <img src="6. Servicios web/rest.png" class="service-custom-img mx-auto" alt="Servicios Web">
+                            <h4>Servicios Web e Integraciones</h4>
+                            <p>Interconexión de sistemas, desarrollo de APIs y comunicación de datos entre plataformas.</p>
+                            <div class="mt-3 d-flex flex-wrap justify-content-center">
+                                <a href="tecnologias.html" class="badge-tech">SOAP</a>
+                                <a href="tecnologias.html" class="badge-tech">REST</a>
+                                <a href="tecnologias.html" class="badge-tech">APIs</a>
+                                <a href="tecnologias.html" class="badge-tech">Java</a>
+                                <a href="tecnologias.html" class="badge-tech">PHP</a>
+                                <a href="tecnologias.html" class="badge-tech">.Net</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="bd" role="tabpanel">
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-10">
+                        <div class="card service-card p-4 text-center">
+                            <img src="4.Base_datos/administración bases de datos.png" class="service-custom-img mx-auto" alt="Bases de Datos">
+                            <h4>Servicios de Datos</h4>
+                            <p>Instalación, administración, mantenimiento, migración y optimización (tuning) en diferentes motores.</p>
+                            <div class="mt-3 d-flex flex-wrap justify-content-center">
+                                <a href="tecnologias.html" class="badge-tech">Oracle</a>
+                                <a href="tecnologias.html" class="badge-tech">SQL Server</a>
+                                <a href="tecnologias.html" class="badge-tech">PostgreSQL</a>
+                                <a href="tecnologias.html" class="badge-tech">MySQL</a>
+                                <a href="tecnologias.html" class="badge-tech">MongoDB</a>
+                                <a href="tecnologias.html" class="badge-tech">MariaDB</a>
+                                <a href="tecnologias.html" class="badge-tech">Access</a>
+                                <a href="tecnologias.html" class="badge-tech">Database Tuning</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="servidores" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card service-card p-4">
+                            <img src="icono_servidores_aqui.png" class="service-custom-img" alt="Servidores" onerror="this.style.display='none'">
+                            <h4>Administración e Instalación</h4>
+                            <p>Instalación y mantenimiento de servidores físicos y virtuales. Análisis de rendimiento.</p>
+                            <div class="mt-3">
+                                <a href="tecnologias.html" class="badge-tech">Servidores Físicos</a>
+                                <a href="tecnologias.html" class="badge-tech">Servidores Virtuales</a>
+                                <a href="tecnologias.html" class="badge-tech">VMWare</a>
+                                <a href="tecnologias.html" class="badge-tech">XEN</a>
+                                <br>
+                                <strong class="small text-muted d-block mt-2">Sistemas Operativos:</strong>
+                                <a href="tecnologias.html" class="badge-tech">Linux</a>
+                                <a href="tecnologias.html" class="badge-tech">Unix</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card service-card p-4">
+                            <img src="icono_nube_aqui.png" class="service-custom-img" alt="Nube" onerror="this.style.display='none'">
+                            <h4>Migración a la Nube</h4>
+                            <p>Migración de servidores a entornos de nube (pública, privada o híbrida) garantizando escalabilidad.</p>
+                            <div class="mt-3">
+                                <a href="tecnologias.html" class="badge-tech">Amazon Web Services (AWS)</a>
+                                <a href="tecnologias.html" class="badge-tech">Google Cloud</a>
+                                <a href="tecnologias.html" class="badge-tech">MS Azure</a>
+                                <a href="tecnologias.html" class="badge-tech">Oracle Cloud</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="innovacion" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-12">
+                        <div class="card service-card p-4">
+                            <img src="1. Servicios_innovación/soluciones big data.png" class="service-custom-img" alt="Innovación">
+                            <h4>Servicios de Innovación y Big Data</h4>
+                            <p>Transformamos tus datos en decisiones estratégicas y modernizamos tu arquitectura empresarial.</p>
+                            <div class="mt-3">
+                                <a href="tecnologias.html" class="badge-tech">Ciencia de Datos</a>
+                                <a href="tecnologias.html" class="badge-tech">Soluciones Big Data</a>
+                                <a href="tecnologias.html" class="badge-tech">Gobierno de Datos</a>
+                                <a href="tecnologias.html" class="badge-tech">Minería de Datos</a>
+                                <a href="tecnologias.html" class="badge-tech">Arquitectura de Datos</a>
+                                <a href="tecnologias.html" class="badge-tech">Arquitectura Empresarial</a>
+                                <a href="tecnologias.html" class="badge-tech">Software Libre</a>
+                                <br>
+                                <strong class="small text-muted d-block mt-2">Inteligencia de Negocios:</strong>
+                                <a href="tecnologias.html" class="badge-tech">Tableau</a>
+                                <a href="tecnologias.html" class="badge-tech">Qlikview</a>
+                                <a href="tecnologias.html" class="badge-tech">PowerBI</a>
+                                <a href="tecnologias.html" class="badge-tech">Oracle Analytics Cloud</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p class="small mb-0">© 2026 Argento Technology Innovation. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
